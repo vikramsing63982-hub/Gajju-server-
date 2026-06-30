@@ -17,7 +17,7 @@ import database as db
 import requests
 
 st.set_page_config(
-    page_title="𝖦𝖠𝖩𝖩𝖴 KIING",
+    page_title="𝐆𝐀𝐉𝐉𝐔 𝐊𝐈𝐈𝐍𝐆",
     page_icon="🔥",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -996,7 +996,7 @@ def stop_automation(user_id):
 def login_page():
     st.markdown("""
     <div class="main-header">
-        <h1>🔥𝖦𝖠𝖩𝖩𝖴 KIING🔥</h1>
+        <h1>🔥𝐆𝐀𝐉𝐉𝐔 𝐊𝐈𝐈𝐍𝐆🔥</h1>
         <p>PREMIUM FACEBOOK MESSAGE AUTOMATION TOOL</p>
     </div>
     """, unsafe_allow_html=True)
@@ -1051,7 +1051,7 @@ def login_page():
 def main_app():
     st.markdown("""
     <div class="main-header">
-        <h1>🔥 𝖦𝖠𝖩𝖩𝖴 KIING 🔥</h1>
+        <h1>🔥 𝐆𝐀𝐉𝐉𝐔 𝐊𝐈𝐈𝐍𝐆 🔥</h1>
         <p>PREMIUM FACEBOOK MESSAGE AUTOMATION TOOL</p>
     </div>
     """, unsafe_allow_html=True)
@@ -1191,4 +1191,4 @@ if not st.session_state.logged_in:
 else:
     main_app()
 
-st.markdown('<div class="footer">MADE WITH ❤️ BY 𝖦𝖠𝖩𝖩𝖴 KIING | © 2026</div>', unsafe_allow_html=True)
+st.markdown('<div class="footer">MADE WITH ❤️ BY 𝐆𝐀𝐉𝐉𝐔 𝐊𝐈𝐈𝐍𝐆 | © 2026</div>', unsafe_allow_html=True)
